@@ -17,9 +17,14 @@ Cheers, XOXO gab-ABC
 
 ## 🫥 Why making this app ?
 
-First answer : why the f*ck not ? I know he is lacking in many areas, but we all started somewhere.
+First answer : why the f*ck not ? 
+
+I know he is lacking in many areas, but we all started somewhere.
+
 This baby is mine, I love him, so do you.
+
 And, yeah, for some reason, I think this app is cool.
+
 Period.
 
 ## 🌟 Special thanks
